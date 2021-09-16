@@ -93,11 +93,12 @@ For reasons unknown, the REST API's collection is actually incomplete. Below is 
 | 6 | Amerish |
 | 8 | Esamir |
 | 14 | Koltyr|
-| 361 | Desolation |
-| 362 | Sanctuary |
 | 96 | VR Training (NC) |
 | 97 | VR Training (TR) |
 | 98 | VR Training (VS) |
+| 361 | Desolation |
+| 362 | Sanctuary |
+| 364 | Tutorial |
 
 # Example C# code
 
@@ -139,11 +140,12 @@ The code below handles extracting both definition and instance ID from zones and
                     4 => "Hossin",
                     6 => "Amerish",
                     8 => "Esamir",
-                    361 => "Desolation",
-                    362 => "Sanctuary",
                     96 => "VR Training (NC)",
                     97 => "VR Training (TR)",
                     98 => "VR Training (VS)",
+                    361 => "Desolation",
+                    362 => "Sanctuary",
+                    364 => "Tutorial",
                     _ => $"Unknown ({DefinitionId})"
                 };
         } }
