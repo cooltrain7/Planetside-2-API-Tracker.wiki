@@ -107,23 +107,23 @@ The code below handles extracting both definition and instance ID from zones and
 ```csharp
     public readonly struct ZoneId
     {
-        public ZoneId(int combinedId)
+        public ZoneId(uint combinedId)
         {
             CombinedId = combinedId;
         }
-        public ZoneId(int definitionId, int instanceId)
+        public ZoneId(uint definitionId, uint instanceId)
         {
             CombinedId = (instanceId << 16) | definitionId;
         }
-        public int CombinedId { get;}
-        public int DefinitionId
+        public uint CombinedId { get;}
+        public uint DefinitionId
         {
             get
             {
                 return CombinedId & 0xFFFF;
             }
         }
-        public int InstanceId
+        public uint InstanceId
         {
             get
             {
@@ -154,7 +154,7 @@ The code below handles extracting both definition and instance ID from zones and
         {
             return $"[Definition: {DefinitionId}/{FriendlyName}, Instance: {InstanceId}]";
         }
-        public static explicit operator int(ZoneId zoneId)=>zoneId.CombinedId;
-        public static explicit operator ZoneId(int zoneId) => new ZoneId(zoneId);
+        public static explicit operator uint(ZoneId zoneId)=>zoneId.CombinedId;
+        public static explicit operator ZoneId(uint zoneId) => new ZoneId(zoneId);
     }
 ```
