@@ -96,6 +96,7 @@ For reasons unknown, the REST API's collection is actually incomplete. Below is 
 | 96 | VR Training (NC) |
 | 97 | VR Training (TR) |
 | 98 | VR Training (VS) |
+| 344 | Oshur |
 | 361 | Desolation |
 | 362 | Sanctuary |
 | 364 | Tutorial |
@@ -143,6 +144,7 @@ The code below handles extracting both definition and instance ID from zones and
                     96 => "VR Training (NC)",
                     97 => "VR Training (TR)",
                     98 => "VR Training (VS)",
+                    344 => "Oshur",
                     361 => "Desolation",
                     362 => "Sanctuary",
                     364 => "Tutorial",
