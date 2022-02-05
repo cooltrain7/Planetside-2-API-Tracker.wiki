@@ -14,15 +14,17 @@ An event that is sent whenever a character unlocks and item. Context holds the s
 | zone_id | string int |
 
 ## Contexts
-| | | | |
-| --- | --- | --- | --- |
-| GiveRewardBundle:Ding | SkillGrantItemLine | GiveRewardBundle:Item | GenericTerminalTransaction | 
-GuildBankWithdrawal | GiveRewardBundle:Mission | PcZone::ReceiveEscrowPackage | SkillGrantItem |
-SellBundle | GiveRewardBundle:None | ScriptAddItem | GiveRewardBundle:CampaignChapter |
-PcZone::ReceiveEscrowPackage | SkillGrantItem | SellBundle | GiveRewardBundle:None |
-ScriptAddItem | GiveRewardBundle:CampaignChapter | GiveRewardBundle:Achievement | GiveRewardBundle:Directive |
-RedeemTerminalProxyItem | RequestTrialItemLine | ReprocessAllSkillItemGrants | MailAddItem |
-GiveRewardBundle:ES_Season
+| | | | 
+| --- | --- | --- |
+| GiveRewardBundle:Ding | SkillGrantItemLine | GiveRewardBundle:Item  
+| GenericTerminalTransaction | GuildBankWithdrawal | GiveRewardBundle:Mission  
+| PcZone::ReceiveEscrowPackage | SkillGrantItem | SellBundle 
+| GiveRewardBundle:None | ScriptAddItem | GiveRewardBundle:CampaignChapter 
+| PcZone::ReceiveEscrowPackage | SkillGrantItem | SellBundle  
+| GiveRewardBundle:None | ScriptAddItem | GiveRewardBundle:CampaignChapter 
+| GiveRewardBundle:Achievement | GiveRewardBundle:Directive | RedeemTerminalProxyItem 
+| RequestTrialItemLine | ReprocessAllSkillItemGrants |MailAddItem 
+| GiveRewardBundle:ES_Season
 
 ## Example
 ```json
