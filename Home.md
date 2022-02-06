@@ -9,23 +9,29 @@ For those looking for a more general guide on the Planetside Census I thoroughly
 * [API Primer by Leonhard](https://github.com/leonhard-s/auraxium/wiki/Census-API-Primer) - An updated version of the of the old official DBG documentation.
 
 # Streaming Events
-Stream events are split into two types, character, and world events.
 
-### Character Events
-* AchievementEarned
-* BattleRankUp
-* Death
-* GainExperience
-* [ItemAdded](https://github.com/cooltrain7/Planetside-2-API-Tracker/wiki/Stream:-ItemAdded)
-* PlayerFacilityCapture
-* PlayerFacilityDefend
-* PlayerLogin
-* PlayerLogout
-* SkillAdded
-* VehicleDestroy
+### Event Types
+There are two possible types of stream events
 
-### World Events
-* ContinentLock
-* ContinentUnlock
-* MetagameEvent
-* FacilityControl
+* **Character** - _Character events are fired per character subscription or all characters if "all" is provided._
+* **World** - _World events are fired per world subscription._
+
+### All Events
+
+| Name | Event Type | Description |
+| --- | --- | --- |
+| AchievementEarned | Character | A player has earned an achievement |
+| BattleRankUp | Character | A player has increased in battle rank |
+| Death | Character | A player has died |
+| GainExperience | Character | A player has earned a tick of experience |
+| [ItemAdded](https://github.com/cooltrain7/Planetside-2-API-Tracker/wiki/Stream:-ItemAdded) | Character | An item has changed state within an inventory |
+| SkillAdded | Character | A player has been granted a skill/certification |
+| PlayerFacilityCapture | Character| A player has taken part in capturing a facility |
+| PlayerFacilityDefend | Character | A player has taken part in defending a facility |
+| VehicleDestroy | Character | A Vehicle has been destroyed |
+| ContinentLock | World | A continent has locked |
+| ContinentUnlock | World | Currently broken |
+| MetagameEvent | World | A MetaGameEvent (Alert/Outfit War) has changed state |
+| FacilityControl | World | A facility has changed state |
+| PlayerLogin | Both | A player has logged in |
+| PlayerLogout | Both | A player has logged out |
