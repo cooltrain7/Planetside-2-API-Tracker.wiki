@@ -1,30 +1,30 @@
 # ItemAdded
-An event that is sent whenever a character unlocks and item. Context holds the source of the event, in the example this is a `SellBundle`
+Despite its name `ItemAdded` is an event that has a wide range of possible contexts.
 
-## Content
+## Payload Content
 
-| Name | Type |
-| --- | --- |
-| character_id | string Long |
-| event_name | string |
-| item_count | string int |
-| item_id | string int |
-| timestamp | string long |
-| world_id | string  int|
-| zone_id | string int |
+As with all Census payloads all types are given as strings, and can be converted to the following base types.
+
+| Name | Type | Description |
+| --- | --- | --- |
+| character_id | uint_64 | The character who trigged the event |
+| event_name | string | The name of the Payload, i.e ItemAdded |
+| item_count | uint_32 | The quantity of items effected |
+| item_id | uint_32 | The id of the item thats added/removed |
+| timestamp | uint_64 | The UTC unix timestamp the event triggered|
+| world_id |  uint_32| The World (Server) the event was triggered from |
+| zone_id | uint_32 | The Zone (Continent) the event was triggered from |
 
 ## Contexts
-| | | | 
+| | | |
 | --- | --- | --- |
-| GiveRewardBundle:Ding | SkillGrantItemLine | GiveRewardBundle:Item  
-| GenericTerminalTransaction | GuildBankWithdrawal | GiveRewardBundle:Mission  
-| PcZone::ReceiveEscrowPackage | SkillGrantItem | SellBundle 
-| GiveRewardBundle:None | ScriptAddItem | GiveRewardBundle:CampaignChapter 
-| PcZone::ReceiveEscrowPackage | SkillGrantItem | SellBundle  
-| GiveRewardBundle:None | ScriptAddItem | GiveRewardBundle:CampaignChapter 
-| GiveRewardBundle:Achievement | GiveRewardBundle:Directive | RedeemTerminalProxyItem 
-| RequestTrialItemLine | ReprocessAllSkillItemGrants |MailAddItem 
-| GiveRewardBundle:ES_Season
+| ScriptAddItem | SkillGrantItemLine | SkillGrantItem  
+| ReprocessAllSkillItemGrants | GenericTerminalTransaction | GuildBankWithdrawal 
+| GiveRewardBundle:None | GiveRewardBundle:Item |GiveRewardBundle:Achievement  
+| GiveRewardBundle:Directive | GiveRewardBundle:Mission | GiveRewardBundle:CampaignChapter 
+| GiveRewardBundle:Ding | GiveRewardBundle:ES_Season | SellBundle
+| MailAddItem | RequestTrialItemLine | RedeemTerminalProxyItem
+| PcZone::ReceiveEscrowPackage
 
 ## Example
 ```json
