@@ -8,8 +8,8 @@ Use and function of outfit assets is spread across multiple stream event types.
 | Anvil(Heavy) | ItemAdded (GuildBankWithdrawal) | None | 6008921 | |
 | Orbital Strike | ItemAdded (GuildBankWithdrawal) | None| 6008742 |
 | Citadel Sheild | ItemAdded (GuildBankWithdrawal) | None | 6008743 |
-| Bastion | ItemAdded (GenericTerminalTransaction) | ItemAdded (GuildBankWithdrawal) | 6008912 | 6008913 |
-| Steel Rain | ItemAdded (GenericTerminalTransaction) | None | 6008747 | |
+| Bastion | ItemAdded (GuildBankWithdrawal) | ItemAdded (GenericTerminalTransaction) | 6008913 |  6008912 |
 | Colossus | ItemAdded (GuildBankWithdrawal) | None | 6008765 | |
+| Steel Rain | ItemAdded (GenericTerminalTransaction) | None | 6008747 | |
 
 *Thanks to Varunda and Maelstrome for data collection*
