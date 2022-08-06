@@ -24,9 +24,13 @@ As with all Census payloads all types are given as strings, and can be converted
 |GiveRewardBundle:Ding|Character has received an item reward from a level up|
 |GiveRewardBundle:Directive|Character has received an item reward from a completing a directive|
 |GiveRewardBundle:ES_Season||
+|GiveRewardBundle:ES_Weekly||
 |GiveRewardBundle:Item|Unknown, seems to be generic item unlock|
+|GiveRewardBundle:MetaGameEvent||
 |GiveRewardBundle:Mission||
 |GiveRewardBundle:None|Unknown|
+|GiveRewardBundle:NpcBehavior||
+|GiveRewardBundle:OutfitWar||
 |GuildBankWithdrawal|Character has removed an item from an outfits "bank"|
 |MailAddItem|Unknown, unused|
 |PcZone::ReceiveEscrowPackage||
