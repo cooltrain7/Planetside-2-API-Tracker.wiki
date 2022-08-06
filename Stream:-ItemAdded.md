@@ -16,15 +16,27 @@ As with all Census payloads all types are given as strings, and can be converted
 | zone_id | uint_32 | The Zone (Continent) the event was triggered from |
 
 ## Contexts
-| | | |
-| --- | --- | --- |
-| ScriptAddItem | SkillGrantItemLine | SkillGrantItem  
-| ReprocessAllSkillItemGrants | GenericTerminalTransaction | GuildBankWithdrawal 
-| GiveRewardBundle:None | GiveRewardBundle:Item |GiveRewardBundle:Achievement  
-| GiveRewardBundle:Directive | GiveRewardBundle:Mission | GiveRewardBundle:CampaignChapter 
-| GiveRewardBundle:Ding | GiveRewardBundle:ES_Season | SellBundle
-| MailAddItem | RequestTrialItemLine | RedeemTerminalProxyItem
-| PcZone::ReceiveEscrowPackage
+| Name | Info |
+| --- | --- |
+|GenericTerminalTransaction||
+|GiveRewardBundle:Achievement||
+|GiveRewardBundle:CampaignChapter|Character has received an item reward from a campaign chapter|
+|GiveRewardBundle:Ding|Character has received an item reward from a level up|
+|GiveRewardBundle:Directive|Character has received an item reward from a completing a directive|
+|GiveRewardBundle:ES_Season|Unknown|
+|GiveRewardBundle:Item|Unknown, seems to be generic item unlock|
+|GiveRewardBundle:Mission||
+|GiveRewardBundle:None||
+|GuildBankWithdrawal|Character has removed an item from an outfits "bank"|
+|MailAddItem||
+|PcZone::ReceiveEscrowPackage||
+|RedeemTerminalProxyItem||
+|ReprocessAllSkillItemGrants||
+|RequestTrialItemLine|Character has received an item as from a trial|
+|ScriptAddItem||
+|SellBundle|Character has received an item purchased from the store|
+|SkillGrantItem|Character has purchased a standalone item (i.e Grenade types) |
+|SkillGrantItemLine|Character has purchased an item that has multiple upgrades (i.e Suit or Ability upgrade)|
 
 ## Example
 ```json
