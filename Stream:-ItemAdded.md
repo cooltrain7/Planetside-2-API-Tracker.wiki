@@ -18,25 +18,25 @@ As with all Census payloads all types are given as strings, and can be converted
 ## Contexts
 | Name | Info |
 | --- | --- |
-|GenericTerminalTransaction||
-|GiveRewardBundle:Achievement||
+|GenericTerminalTransaction|Character has received an item from a terminal (i.e Construction object, Outfit Expedition Debrief) |
+|GiveRewardBundle:Achievement|Character has received an item reward from a medal (i.e Certs, or Bounty Reward)|
 |GiveRewardBundle:CampaignChapter|Character has received an item reward from a campaign chapter|
 |GiveRewardBundle:Ding|Character has received an item reward from a level up|
 |GiveRewardBundle:Directive|Character has received an item reward from a completing a directive|
-|GiveRewardBundle:ES_Season|Unknown|
+|GiveRewardBundle:ES_Season||
 |GiveRewardBundle:Item|Unknown, seems to be generic item unlock|
 |GiveRewardBundle:Mission||
-|GiveRewardBundle:None||
+|GiveRewardBundle:None|Unknown|
 |GuildBankWithdrawal|Character has removed an item from an outfits "bank"|
-|MailAddItem||
+|MailAddItem|Unknown, unused|
 |PcZone::ReceiveEscrowPackage||
 |RedeemTerminalProxyItem||
 |ReprocessAllSkillItemGrants||
 |RequestTrialItemLine|Character has received an item as from a trial|
-|ScriptAddItem||
+|ScriptAddItem|Character has recived an item from a script (i.e NSO faction access, easter egg items)|
 |SellBundle|Character has received an item purchased from the store|
 |SkillGrantItem|Character has purchased a standalone item (i.e Grenade types) |
-|SkillGrantItemLine|Character has purchased an item that has multiple upgrades (i.e Suit or Ability upgrade)|
+|SkillGrantItemLine|Character has purchased an item that has multiple upgrades (i.e Suit,Ability,Implant)|
 
 ## Example
 ```json
