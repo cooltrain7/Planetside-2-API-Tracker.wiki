@@ -25,18 +25,18 @@ As with all Census payloads all types are given as strings, and can be converted
 |GiveRewardBundle:Directive|Character has received an item reward from a completing a directive|
 |GiveRewardBundle:ES_Season||
 |GiveRewardBundle:ES_Weekly||
-|GiveRewardBundle:Item|Unknown, seems to be generic item unlock|
+|GiveRewardBundle:Item|Character has recived an genric item (Used by Implant packs)|
 |GiveRewardBundle:MetaGameEvent||
 |GiveRewardBundle:Mission||
-|GiveRewardBundle:None|Unknown|
+|GiveRewardBundle:None|
 |GiveRewardBundle:NpcBehavior||
-|GiveRewardBundle:OutfitWar||
+|GiveRewardBundle:OutfitWar|Character has recived an item reward from an outfit war|
 |GuildBankWithdrawal|Character has removed an item from an outfits "bank"|
-|MailAddItem|Unknown, unused|
+|MailAddItem||
 |PcZone::ReceiveEscrowPackage||
 |RedeemTerminalProxyItem||
 |ReprocessAllSkillItemGrants||
-|RequestTrialItemLine|Character has received an item as from a trial|
+|RequestTrialItemLine|Character has received an item from a trial request|
 |ScriptAddItem|Character has recived an item from a script (i.e NSO faction access, easter egg items)|
 |SellBundle|Character has received an item purchased from the store|
 |SkillGrantItem|Character has purchased a standalone item (i.e Grenade types) |
