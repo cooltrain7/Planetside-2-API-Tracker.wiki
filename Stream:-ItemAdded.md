@@ -18,6 +18,7 @@ As with all Census payloads all types are given as strings, and can be converted
 ## Contexts
 | Name | Info |
 | --- | --- |
+|AdminAddItem|Character has received an item from an admin|
 |GenericTerminalTransaction|Character has received an item from a terminal (i.e Construction object, Outfit Expedition Debrief) |
 |GiveRewardBundle:Achievement|Character has received an item reward from a medal (i.e Certs, or Bounty Reward)|
 |GiveRewardBundle:CampaignChapter|Character has received an item reward from a campaign chapter|
