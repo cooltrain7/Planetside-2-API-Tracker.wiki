@@ -20,11 +20,11 @@ There are two possible types of stream events
 
 | Name | Event Type | Description |
 | --- | --- | --- |
-| AchievementEarned | Character | A character has earned an achievement (Ribbon/Medal/Mission) |
-| BattleRankUp | Character | A character has increased in battle rank |
+| [AchievementEarned](https://github.com/cooltrain7/Planetside-2-API-Tracker/wiki/Stream:AchievementEarned) | Character | A character has earned an achievement (Ribbon/Medal/Mission) |
+| [BattleRankUp](https://github.com/cooltrain7/Planetside-2-API-Tracker/wiki/Stream:BattleRankUp) | Character | A character has increased in battle rank |
 | Death | Character | A character has died |
 | GainExperience | Character | A character has earned a tick of experience |
-| [ItemAdded](https://github.com/cooltrain7/Planetside-2-API-Tracker/wiki/Stream:-ItemAdded) | Character | An item has changed state within an inventory |
+| [ItemAdded](https://github.com/cooltrain7/Planetside-2-API-Tracker/wiki/Stream:ItemAdded) | Character | An item has changed state within an inventory |
 | SkillAdded | Character | A character has been granted a skill/certification |
 | PlayerFacilityCapture | Character| A character has taken part in capturing a facility |
 | PlayerFacilityDefend | Character | A character has taken part in defending a facility |
