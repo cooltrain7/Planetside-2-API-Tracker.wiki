@@ -11,9 +11,9 @@ Note: *There is no indication if this rank increase is a ASP rank increase.*
 | character_id | uint_64 | The character who trigged the event |
 | event_name | string | The name of the Payload, i.e AchievementEarned |
 | battle_rank | uint_32 | The characters new rank |
-| timestamp | uint_64 | The UTC unix timestamp the event triggered|
 | world_id |  uint_32| The World (Server) the event was triggered from |
 | zone_id | uint_32 | The Zone (Continent) the event was triggered from |
+| timestamp | uint_64 | The UTC unix timestamp the event triggered|
 
 ## Example
 ```json
