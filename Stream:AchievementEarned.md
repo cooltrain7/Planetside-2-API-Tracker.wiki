@@ -7,8 +7,8 @@
 
 | Name | Type | Description |
 | --- | --- | --- |
-| character_id | uint_64 | The character who trigged the event |
 | event_name | string | The name of the Payload, i.e AchievementEarned |
+| character_id | uint_64 | The character who trigged the event |
 | achievement_id| uint_32 | The ID of the achievement |
 | timestamp | uint_64 | The UTC unix timestamp the event triggered|
 | world_id |  uint_32| The World (Server) the event was triggered from |
