@@ -7,13 +7,13 @@ As with all Census payloads all types are given as strings, and can be converted
 
 | Name | Type | Description |
 | --- | --- | --- |
-| character_id | uint_64 | The character who trigged the event |
 | event_name | string | The name of the Payload, i.e ItemAdded |
+| character_id | uint_64 | The character who trigged the event |
 | item_count | uint_32 | The quantity of items effected |
 | item_id | uint_32 | The id of the item thats added/removed |
-| timestamp | uint_64 | The UTC unix timestamp the event triggered|
 | world_id |  uint_32| The World (Server) the event was triggered from |
 | zone_id | uint_32 | The Zone (Continent) the event was triggered from |
+| timestamp | uint_64 | The UTC unix timestamp the event triggered|
 
 ## Contexts
 | Name | Info |
