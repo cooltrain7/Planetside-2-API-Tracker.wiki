@@ -10,7 +10,7 @@
 | amount | uint_32 | The amount of experience earned |
 | character_id | uint_64 | The character who earned the experience |
 | loadout_id | uint_32 | The loadout (class) of the character who earned the experience |
-| other_id | uint_32 | The other character *or* NPC ID in the experience interaction |
+| other_id | uint_64 | The other character *or* NPC ID in the experience interaction |
 | experience_id | uint_32 | The ID of the experience tick |
 | team_id | uint_32 | The team (faction) of the character who earned experience |
 | world_id | uint_32 | The World (Server) the event was triggered from |
